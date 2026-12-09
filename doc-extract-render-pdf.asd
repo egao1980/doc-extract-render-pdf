@@ -1,7 +1,7 @@
 (defsystem "doc-extract-render-pdf"
   :version "0.1.0"
   :description "PDF render/parse for extracted-document via browser-protocol print-pdf"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("doc-extract-render" "browser-protocol")
   :serial t
