@@ -11,7 +11,7 @@
   :in-order-to ((test-op (test-op "doc-extract-render-pdf/tests"))))
 
 (defsystem "doc-extract-render-pdf/tests"
-  :depends-on ("doc-extract-render-pdf" "rove")
+  :depends-on ("doc-extract-render-pdf" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
